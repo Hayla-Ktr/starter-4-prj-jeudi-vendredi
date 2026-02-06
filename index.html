@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet — Landing page</title>
+
+    <!-- Bug intentionnel #1 : chemin CSS incorrect (à diagnostiquer via DevTools) -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#">
+          <!-- Bug intentionnel #2 : src cassé (chemin/nom) -->
+          <img
+            class="brand__logo"
+            src="K._expertise.png"
+            alt="Logo du projet"
+            width="32"
+            height="32"
+          />
+          <span class="brand__name">K. Expertise</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a class="site-nav__link" href="#probleme">Problème</a>
+          <a class="site-nav__link" href="#cible">Pour qui ?</a>
+          <a class="site-nav__link" href="#mvp">Fonctionnalités</a>
+          <a class="site-nav__link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="kicker">Créer par des entrepreneurs, pour des entrepreneurs.</p>
+
+            <!-- Bug intentionnel #3 : classe HTML typo → une règle CSS ne s’applique pas -->
+            <h1 class="hero__title">L'écosystème numérique dédié aux artisans créateurs.</h1>
+
+            <p class="hero__subtitle">
+              Optimisez votre rentabilité, gérez vos stocks en temps réel et rejoignez une communauté d'experts. Transformez votre passion en un business structuré avec K. Expertise.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Rejoindre la communauté</a>
+              <a class="btn btn--ghost" href="#mvp">Calculer ma rentabilité</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <img
+              class="hero__image"
+              src="K._expertise_héro_2.png"
+              alt=""
+              width="420"
+              height="260"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="probleme">
+        <div class="container">
+          <h2 class="section__title">Le problème</h2>
+          <ul class="bullets">
+            <li>Les artisans créateurs manquent d'outils de gestion adaptés à leur réalité.</li>
+            <li>Des erreurs de calcul de prix et une gestion de stock approximative qui minent la rentabilité.</li>
+            <li>Trop de temps perdu à tester des machines et des matériaux sans guide fiable.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="cible">
+        <div class="container">
+          <h2 class="section__title">Pour qui ?</h2>
+          <div class="cards">
+            <article class="card">
+              <h3 class="card__title">Segment principal</h3>
+              <p class="card__text">
+                Décris ta cible concrètement (métier, contexte, contraintes).
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Pourquoi eux ?</h3>
+              <p class="card__text">
+                Explique pourquoi ce segment souffre le plus et pourquoi c’est prioritaire.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="mvp">
+        <div class="container">
+          <h2 class="section__title">Nos fonctionnalités</h2>
+          <p class="section__lead">Un outil complet pour optimiser votre activité artisanale.</p>
+          <div class="cards">
+            <article class="card">
+              <h3 class="card__title">Suivi des stocks en temps réel</h3>
+              <p class="card__text">Gérez vos matières premières et recevez des alertes avant la rupture pour ne jamais arrêter votre production.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Chat d'entraide & Crash-tests</h3>
+              <p class="card__text">Accédez à une base de données de réglages machines testés et échangez avec d'autres artisans passionnés.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Calculateur de prix de revient</h3>
+              <p class="card__text">Un outil intelligent pour définir vos marges en intégrant le coût des matériaux, du temps machine et de la main-d'œuvre.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="container">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__lead">
+            Prêt à structurer votre passion ? Rejoignez la liste d'attente pour accéder en avant-première aux outils de gestion et aux crash-tests exclusifs.
+          </p>
+          <div class="contact">
+  <a class="btn btn--primary" href="mailto:contact@kexpertise.com">Envoyer un message</a>
+  <a class="btn btn--ghost" href="https://www.youtube.com/@Mllekboutique" target="_blank">Suivre sur YouTube</a>
+</div>
+
+          <div class="contact">
+            <!-- Bug intentionnel #4 : typo dans la classe → style “primary” manquant -->
+            <a class="btn btn-primary" href="mailto:contact@kexpertise.com">Envoyer un email</a>
+            <a class="btn btn-ghost" href="https://www.mllekboutique.com">Web</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__text">
+          © <span id="year">2026</span> — K. Expertise, tout droit réserver 2026.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
